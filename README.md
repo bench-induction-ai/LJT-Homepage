@@ -23,9 +23,6 @@ bundle exec jekyll serve -l -H localhost
 
 The site is then available at `http://localhost:4000/LJT-Homepage`.
 
----
+## Deployment
 
-<div align="center">
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-</div>
+The site is deployed with the `.github/workflows/jekyll.yml` workflow, which builds and publishes the site to GitHub Pages on every push to `master`. GitHub Pages must be enabled for the repository under **Settings → Pages** with **Source: GitHub Actions**.
